@@ -33,18 +33,19 @@
       <tr valign="top">
 
   <!--Spiekeroog Dock-->
-    <td width="220" align="center" style="border: 2px dashed gray;">
-  <style>
-    .spin { animation: spin 4s linear infinite; }
-    @keyframes spin { to { transform: rotateY(360deg); } }
-  </style>
-    <div style="width: 200px; height: 200px; border: 1px solid black;">
-    <a href="https://raw.githubusercontent.com/finley-davis/website/main/photos/IMG_7602.jpeg"><img class="spin" src="https://raw.githubusercontent.com/finley-davis/website/main/photos/IMG_7602.jpeg" alt="Spiekeroog" width="200" height="200" border="0" style="object-fit: contain;"></a>
+  <td width="220" align="center" style="border: 2px dashed gray;">
+    <style>
+      .wave span { display: inline-block; animation: wave 0.5s ease-in-out infinite alternate; }
+      .wave span:nth-child(even) { animation-delay: -0.5s; }
+      @keyframes wave { to { transform: translateY(-8px); } }
+    </style>
+    <div class="wave" style="width: 200px; height: 200px; border: 1px solid black;">
+      <span><a href="https://raw.githubusercontent.com/finley-davis/website/main/photos/IMG_7602.jpeg"><img src="https://raw.githubusercontent.com/finley-davis/website/main/photos/IMG_7602.jpeg" alt="Spiekeroog" width="200" height="200" border="0" style="object-fit: contain;"></a></span>
     </div> <br>
     <b>Spiekeroog Dock</b><br>
     Spiekeroog, Germany<br>
     December 2026<br>
-    </td>
+  </td>
 
     <!--Ha Long Bay-->
     <td width="220" align="center" style="border: 2px dashed gray;">
@@ -88,8 +89,6 @@
 
     <td width="220" align="center" style="border: 2px dashed gray;">
       <style>
-        .spin { animation: spin 2s steps(8) infinite; }
-        @keyframes spin { to { transform: rotateY(360deg); } }
         .wobble { animation: wobble 2s ease-in-out infinite alternate; }
         @keyframes wobble { from { transform: scale(1); } to { transform: scale(0.8); } }
       </style>
