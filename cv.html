@@ -39,7 +39,27 @@
     </table>
   </center>
 
+
+  <style>
+  .drop { position: fixed; top: -50px; font-size: 30px; animation: fall 3s linear infinite; }
+  @keyframes fall { to { transform: translateY(110vh); } }
+  </style>
+  <div class="drop" style="left: 10%;">💧</div>
+  <div class="drop" style="left: 35%; animation-duration: 4s; animation-delay: -4s;">💧</div>
+  <div class="drop" style="left: 60%; animation-duration: 2.5s; animation-delay: -2.5s;">💧</div>
+  <div class="drop" style="left: 85%; animation-duration: 3.5s; animation-delay: -0.5s;">💧</div>
+
+  <!--<style>
+    .guy { position: fixed; bottom: 10px; left: 0; font-size: 40px; animation: walk 8s linear infinite alternate; }
+    .guy span { display: inline-block; animation: face 8s steps(1) infinite, hop 0.4s ease-out infinite alternate; }
+    @keyframes walk { to { left: calc(100% - 50px); } }
+    @keyframes face { 0%, 50% { scale: -1 1; } }
+    @keyframes hop { to { translate: 0 -200px; } }
+  </style>
+  <div class="guy"><span>🪨</span></div>-->
+
   <hr>
   <center>hfdavis@udel.edu</center>
+
 </body>
 </html>
