@@ -85,11 +85,18 @@
 
 
   <!--popup box -->
-  <div id="popup" style="position: fixed; top: 30%; left: 50%; transform: translateX(-50%); width: 280px; padding: 20px; background: white; border: 4px ridge gray; text-align: center; z-index: 10;">
+  <div id="popup" style="display: none; position: fixed; top: 30%; left: 50%; transform: translateX(-50%); width: 280px; padding: 20px; background: white; border: 4px ridge gray; text-align: center; z-index: 10;">
   <h2><font color="green">Welcome!</font></h2>
   <p>This website is a showcase of my work and interests</p>
   <button onclick="document.getElementById('popup').style.display='none'">Close</button>
-</div>
+  </div>
+
+    <!-- popup timing, wait a sec-->
+  <script>
+  setTimeout(function () {
+    document.getElementById('popup').style.display = 'block';
+  }, 1 * 1000); // Show popup after 3 seconds (miliseconds is units here)
+  </script>
 
 </body>
 </html>
