@@ -3,6 +3,16 @@
 <head>
   <meta charset="utf-8">
   <title>Hudson Finley Davis</title>
+  <style>
+    .about-heading { display: flex; align-items: center; justify-content: space-between; }
+    .bouncer {
+      flex: 0 0 80px;
+      width: 80px;
+      margin-right: 1000px;
+      animation: bounce 0.6s ease-in-out infinite alternate;
+    }
+    @keyframes bounce { to { transform: translateY(-40px); } }
+  </style>
 </head>
 <body>
 
@@ -28,8 +38,13 @@
   </center>
   <hr>
 
-  <h1>About Me</h1>
-  <p>I have a degree in Hydrogeology and a minor in Computer Science from the University of Texas at Austin, and am currently a Master's student at the University of Delaware. I study coastal hydrogeology using numerical and statistical models.</p>
+  <div class="about-me">
+    <div class="about-heading">
+      <h1>About Me</h1>
+      <img class="bouncer" src="https://raw.githubusercontent.com/finley-davis/website/main/photos/4425303C-542C-494D-8DB0-BF989384A06C 2.jpeg" alt="">
+    </div>
+    <p>I have a degree in Hydrogeology and a minor in Computer Science from the University of Texas at Austin, and am currently a Master's student at the University of Delaware. I study coastal hydrogeology using numerical and statistical models.</p>
+  </div>
 
   <h1 id="research">Research Projects</h1>
 
@@ -75,14 +90,6 @@
 
   <hr>
   <center>hfdavis@udel.edu</center>
-
-  <!-- Goofy little image, may remove later-->
-  <style>
-  .bouncer { position: fixed; right: 20px; bottom: 20px; width: 80px; animation: bounce 0.6s ease-in-out infinite alternate; }
-  @keyframes bounce { to { transform: translateY(-40px); } }
-  </style>
-  <img class="bouncer" src="https://raw.githubusercontent.com/finley-davis/website/main/photos/4425303C-542C-494D-8DB0-BF989384A06C 2.jpeg" alt="">
-
 
   <!--popup box -->
   <div id="popup" style="display: none; position: fixed; top: 30%; left: 50%; transform: translateX(-50%); width: 280px; padding: 20px; background: white; border: 4px ridge gray; text-align: center; z-index: 10;">
